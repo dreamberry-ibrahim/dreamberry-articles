@@ -34,3 +34,6 @@ If you create content in this niche, the honest angle is also the effective one.
 1. AirdropBuzz Creator Campaign - https://airdropbuzz.com/creator-campaign
 2. AirdropBuzz AI Airdrop Risk Checker - https://airdropbuzz.com/tools/ai-airdrop-risk-checker/
 3. AirdropBuzz - https://airdropbuzz.com/
+
+
+*Revision note, December 26, 2026: For clarity, #AirdropBuzzCreator and a campaign link are NOT mandatory for every entry under the published campaign. Legitimate campaigns can involve approvals or deposits; those are risks to evaluate rather than proof a campaign is illegitimate. A separate wallet reduces exposure only when keys, assets and permissions are genuinely separate.*
